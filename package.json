@@ -1,0 +1,18 @@
+{
+  "name": "generic-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --grep @UI",
+    "test:api": "playwright test --grep @API",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.46.0",
+    "@types/node": "^25.9.3",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.5.0"
+  }
+}
