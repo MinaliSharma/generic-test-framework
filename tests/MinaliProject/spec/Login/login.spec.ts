@@ -1,5 +1,5 @@
-import { test, expect } from '../../core/base';
-import { qscConfig } from './qsc.config';
+import { test, expect } from '../../../../core/base';
+import { qscConfig } from '../../config/qsc.config';
 
 test.use({ projectConfig: qscConfig });
 

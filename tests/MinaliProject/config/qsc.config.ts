@@ -1,4 +1,4 @@
-import { ProjectConfig } from '../../core/types';
+import { ProjectConfig } from '../../../core/types';
 
 /**
  * Everything specific to QSC lives here. Core never sees this file.
